@@ -206,7 +206,7 @@ function renderOrders(){
 function renderDrivers(){
   $('#drivers').innerHTML=`<thead><tr><th>المندوب</th><th class="n">أوردرات معاه</th><th class="n">كاش في إيده</th><th></th></tr></thead>
   <tbody>${state.drivers.map(d=>`<tr>
-    <td><b>${esc(d.name)}</b><div style="font-size:11.5px;color:var(--dim)">${esc(d.phone)}</div></td>
+    <td><b>${esc(d.name)}</b><div style="font-size:11.5px;color:var(--dim)"><span dir="ltr" style="unicode-bidi:isolate">${esc(d.phone)}</span></div></td>
     <td class="n">${loadOf(d.id)}</td>
     <td class="n"><b style="color:${d.cash?'var(--accent)':'var(--dim)'}">${money(d.cash)}</b></td>
     <td class="n" style="white-space:nowrap"><button class="btn sm" data-settle="${d.id}" type="button" ${d.cash?'':'disabled'}>تصفية الكاش</button></td>
